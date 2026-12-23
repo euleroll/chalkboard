@@ -20,6 +20,8 @@ Personal notes with an intuition-first approach
 
 ---
 
+(Note: This is a new repo created after migration from private repo)
+
 ### ✨ Approach 
 
 These are personal notes prioritizing ideas and intuition while maintaining a reasonable amount of rigor.
